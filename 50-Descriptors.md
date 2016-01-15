@@ -1,52 +1,50 @@
 1. Creative
 2. Thoughtful
 3. Happy
-4. 
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-14.
-15. 
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-42.
-43.
-44.
-45.
-46.
-47.
-48.
-49.
-50.
- 
+4. Spontaneous
+5. Fun
+6. Ambitious
+7. Conscientious
+8. Easy-going
+9. Loyal
+10. Enthusiastic 
+11. Loving
+12. Responsible
+13. Confident
+14. Adaptive
+15. Positive
+16. Hard-working 
+17. Eager
+18. Peaceful
+19. Caring
+20. Personable
+21. Approachable
+22. Honest
+23. Down-to-Earth
+24. Inventive
+25. Balanced
+26. Independent
+27. Quirky
+28. Outgoing
+29. Logical
+30. Cheerful
+31. Resourceful
+32. Attentive
+33. Strong
+34. Intelligent
+35. Tactful
+36. Modest
+37. Imaginative
+38. Sensitive
+39. Helpful
+40. Good Listener
+41. Genuine
+42. Trustworthy
+43. Communicative
+44. Curious
+45. Artistic
+46. Unselfish
+47. Upbeat
+48. Friendly
+49. Respectful
+50. Sincere
